@@ -9,6 +9,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/BYWled?style=for-the-badge&logo=github&label=Followers&color=1f6feb)](https://github.com/BYWled)
 [![GitHub stars](https://img.shields.io/github/stars/BYWled?style=for-the-badge&logo=github&label=Stars&color=f0883e)](https://github.com/BYWled)
 [![Profile views](https://komarev.com/ghpvc/?username=BYWled&color=blueviolet&style=for-the-badge&label=Profile+Views)](https://github.com/BYWled)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge)](LICENSE)
 
 <br/>
 
